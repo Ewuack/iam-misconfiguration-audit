@@ -1,0 +1,8 @@
+Finding,Description,Risk Level,Impact,Compliance Mapping,Recommended Fix
+Overly permissive roles,Users have broad permissions beyond job function,High,Privilege escalation,HIPAA/SOC2,Replace with least-privilege roles
+Unused accounts,Accounts active but unused for 90+ days,Medium,Unauthorized access,HIPAA/SOC2,Disable or remove unused accounts
+Missing MFA on admin accounts,Privileged accounts lack MFA,High,Account compromise,HIPAA/SOC2,Enforce MFA for all admins
+Service accounts with admin roles,Service accounts granted admin-level permissions,High,Lateral movement,HIPAA/SOC2,Assign minimal roles to service accounts
+Shared accounts,Multiple users sharing credentials,High,No accountability,HIPAA/SOC2,Eliminate shared accounts
+No quarterly access reviews,Permissions not reviewed regularly,Medium,Accumulated risk,HIPAA/SOC2,Implement quarterly access reviews
+Default roles assigned,Users assigned default overly-permissive roles,Medium,Excessive access,HIPAA/SOC2,Replace with custom least-privilege roles
